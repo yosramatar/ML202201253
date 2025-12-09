@@ -1,0 +1,15 @@
+name: signvision
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - tensorflow==2.19.1
+      - mediapipe==0.10.21
+      - opencv-python
+      - scikit-learn
+      - numpy
+      - pandas
+      - matplotlib
